@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tax Quiz — 30 Questions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🧾 <span>Tax</span> Quiz</h1>
+    <p>30 questions · See how well you know U.S. federal tax rules</p>
+  </header>
+
+  <!-- ── Quiz section ──────────────────────────────────────────────────── -->
+  <main id="quiz-section" class="card" aria-live="polite">
+
+    <!-- progress -->
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span id="progress-text">Question 1 of 30</span>
+        <span id="score-live"></span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <!-- question -->
+    <div class="question-header">
+      <span class="question-badge" id="question-number">Q1</span>
+      <p id="question-text"></p>
+    </div>
+
+    <!-- options -->
+    <ul id="options-list" role="list"></ul>
+
+    <!-- explanation -->
+    <div class="explanation-box" id="explanation" hidden>
+      <strong>📖 Explanation</strong>
+      <span id="explanation-text"></span>
+    </div>
+
+    <!-- next -->
+    <button id="next-btn" hidden>Next →</button>
+
+  </main>
+
+  <!-- ── Results section ───────────────────────────────────────────────── -->
+  <section id="results-section" class="card" hidden>
+    <div class="results-header">
+      <h2>Quiz Complete!</h2>
+      <p class="score-display" id="final-score"></p>
+      <p id="final-message"></p>
+    </div>
+
+    <p class="review-heading">📋 Full Review</p>
+    <ul id="review-list"></ul>
+
+    <button id="restart-btn">🔁 Try Again</button>
+  </section>
+
+  <script type="module" src="quiz.js"></script>
+</body>
+</html>
